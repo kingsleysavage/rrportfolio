@@ -1,0 +1,339 @@
+* {
+  box-sizing: border-box;
+}
+
+.body-style {
+  background-color: rgb(252, 250, 248);
+  color: rgb(3, 3, 3);
+}
+
+.Footer {
+  grid-area: footer;
+  background-color: #0099cc;
+  color: #ffffff;
+  text-align: center;
+}
+
+.Footer .Contact {
+  font-size: 50px;
+}
+
+h1 {
+  text-align: center;
+}
+
+.Topnav {
+  overflow: hidden;
+  background-color: #333;
+}
+.Topnav a {
+  float: right;
+  text-align: right;
+  color: #f2f2f2;
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  font-size: 17px;
+}
+.text {
+  color: white;
+}
+.aboutcontainer .About .Abouth1 {
+  position: relative;
+  top: 30%;
+  left: 50%;
+  transform: translate(-50%, -30%);
+  width: 90vw;
+  max-width: 300px;
+  height: 90vh;
+  max-height: 60px;
+  border: 3px solid #333;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  background-color: #333;
+  color: #fff;
+  overflow: auto;
+  z-index: 10;
+}
+.aboutcontainer .About .Aboutp {
+  border-left: 6px solid black;
+  padding-left: 30px;
+  padding-right: 10px;
+  background-color: lightgray;
+  border-radius: 6px;
+}
+.homecontainer {
+  text-align: center;
+  padding-top: 0px;
+}
+
+.meimage {
+  padding-left: 12px;
+  max-height: 400px;
+}
+
+.iimage {
+  height: 50vh;
+  max-height: 400px;
+  left: 50%;
+  transform: translate(30%, -0%);
+  border: 2px outset #333;
+  border-radius: 6px;
+  width: 50vw;
+}
+
+.homeandimg {
+  text-align: center;
+}
+
+.homecontainer h1 {
+  font-size: 75px;
+}
+.homecontainer p {
+  font-size: 25px;
+}
+.bodycontainer .Projects {
+  padding-top: 200px;
+  font-size: 50px;
+}
+.bodycontainer .Skills {
+  font-size: 50px;
+  padding-top: 200px;
+}
+.bodycontainer .Contact {
+  font-size: 50px;
+  padding-top: 200px;
+}
+.Topnav a:visited {
+  color: #f2f2f2;
+  background-color: #333;
+  text-decoration: none;
+}
+
+a:visited {
+  color: purple;
+  background-color: transparent;
+  text-decoration: none;
+}
+
+.Topnav a:hover {
+  color: black;
+  background-color: #ddd;
+  text-decoration: none;
+}
+
+.Topnav a.Active {
+  color: white;
+  background-color: #04aa6d;
+}
+
+@media screen and (min-width: 601px) {
+  .aboutcontainer .About .Abouth1 {
+    margin-left: ;
+  }
+  .meimage {
+    padding-top: 30px;
+    height: 3000px;
+    width: 100%;
+    display: block;
+    opacity: 1;
+    backface-visibility: hidden;
+    transition: 0.5s ease;
+  }
+
+  .meimagecontainer {
+    position: relative;
+    width: 50%;
+    float: right;
+    padding-right: 20px;
+  }
+
+  .Middle {
+    transition: 0.5s ease;
+    opacity: 0;
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    -ms-transform: translate(-50%, -50%);
+    text-align: center;
+  }
+
+  .meimagecontainer:hover .Middle {
+    opacity: 1;
+  }
+
+  .meimagecontainer:hover .meimage {
+    opacity: 0.3;
+  }
+
+  .text {
+    background-color: #04aa6d;
+    color: white;
+    font-size: 16px;
+    padding: 16px 32px;
+  }
+  .homecontainer {
+    float: left;
+    width: 50%;
+    text-align: left;
+  }
+  .About {
+    padding-top: 500px;
+    text-align: center;
+    width: 100%;
+  }
+  .Abouth1 {
+    font-size: 40px;
+  }
+  .Aboutp {
+    font-size: 20px;
+  }
+  .meimage {
+    float: right;
+  }
+
+  .homecontainer .Homeh1 {
+    font-size: 40px;
+  }
+  .homecontainer .Homep {
+    font-size: 20px;
+  }
+  .bodycontainer .bcp {
+    padding-top: 200px;
+  }
+  .bodycontainer .bcp h1 {
+    font-size: 30px;
+  }
+  .img-container {
+    float: left;
+    width: 33.33%;
+    padding: 5px;
+  }
+  .clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+  }
+
+  .homecontainer {
+    text-align: center;
+    padding-top: 0px;
+  }
+
+  .meimage {
+    padding-left: 12px;
+    max-height: 1000px;
+    height: auto;
+  }
+
+  .homeandimg {
+    text-align: center;
+  }
+
+  .homecontainer h1 {
+    font-size: 75px;
+  }
+  .homecontainer p {
+    font-size: 25px;
+  }
+  .bodycontainer .Projects {
+    padding-top: 200px;
+    font-size: 50px;
+  }
+  .bodycontainer .Skills {
+    font-size: 50px;
+    padding-top: 200px;
+  }
+  .bodycontainer .Contact {
+    font-size: 50px;
+    padding-top: 200px;
+  }
+  .Topnav a:visited {
+    color: #f2f2f2;
+    background-color: #333;
+    text-decoration: none;
+  }
+
+  a:visited {
+    color: purple;
+    background-color: transparent;
+    text-decoration: none;
+  }
+
+  .Topnav a:hover {
+    color: black;
+    background-color: #ddd;
+    text-decoration: none;
+  }
+
+  .Topnav a.Active {
+    color: white;
+    background-color: #04aa6d;
+  }
+}
+
+@media screen and (min-width: 768px) {
+  .homecontainer .Homeh1 {
+    font-size: 5vw;
+    padding-top: 10px;
+  }
+  .homecontainer .Homep {
+    font-size: 2.5vw;
+  }
+
+  .meimagecontainer {
+    float: right;
+  }
+  .homeandimg {
+  }
+  .bodycontainer .Projects {
+    padding-top: 0px;
+    font-size: 50px;
+  }
+  .img-container {
+    float: left;
+    width: 33.33%;
+    padding: 5px;
+  }
+  .clearfix::after {
+    content: "";
+    clear: both;
+    display: table;
+  }
+}
+
+@media screen and (min-width: 992px) {
+  .bodycontainer .Projects {
+    padding-top: 0px;
+    font-size: 7vw;
+  }
+
+  .homecontainer .Homeh1 {
+    font-size: 7vw;
+    padding-top: 0px;
+  }
+  .homecontainer .Homep {
+    font-size: 2vw;
+  }
+  .aboutcontainer {
+    padding-top: 300px;
+  }
+}
+
+@media screen and (max-width: 600px) {
+  .img-container {
+    width: 50%;
+    height: 100%;
+    padding-top: 12px;
+    flex-direction: row;
+  }
+  .bodycontainer .bcp600 {
+    text-align: center;
+  }
+  .clearfix::after {
+    content: "";
+    clear: both;
+    display: flex;
+  }
+}
